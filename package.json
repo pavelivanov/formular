@@ -112,9 +112,9 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "size-limit": "^11.2.0",
-    "@size-limit/preset-small-lib": "^11.2.0",
+    "@size-limit/preset-small-lib": "^12.1.0",
     "tsdown": "^0.21.0",
     "typescript": "^5.7.0",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.8"
   }
 }
